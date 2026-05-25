@@ -1,0 +1,6 @@
+{
+  "name": "Artemiga",
+  "description": "Café de especialidad y pan artesanal con propósito en CDMX. Experiencia artesanal en Roma, Condesa, Polanco y Juárez.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
